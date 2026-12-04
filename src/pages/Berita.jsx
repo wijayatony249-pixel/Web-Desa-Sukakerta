@@ -14,7 +14,7 @@ return <Panel c="relative overflow-hidden text-white">
 <div className="relative z-10 flex flex-col gap-7 text-white">
 <H>Berita<br/>dan agenda</H>
 <Reveal dir="fade"><div className="flex flex-wrap gap-2" role="group" aria-label="Kategori">{kat.map(c=><button key={c} aria-pressed={k===c} onClick={()=>setK(c)} className={`min-h-11 rounded-xl px-4 font-semibold transition ${k===c?'bg-pine text-white':'bg-white/85 text-[#0b2a20] hover:bg-white'}`}>{c}</button>)}</div></Reveal>
-<div className="grid gap-4 md:grid-cols-2">{list.map((b,i)=><Reveal key={b.slug} dir="up" delay={Math.min(i*80,400)} className="flex"><Link to={`/berita/${b.slug}`} className={`${card} w-full bg-white/85 text-[#0b2a20] hover:bg-white`}><small className="font-semibold uppercase tracking-wider">{b.kategori} · {tgl(b.tanggal)}</small><h3 className="mt-2 font-display text-3xl uppercase leading-none">{b.judul}</h3><p className="mt-3">{b.ringkas}</p></Link></Reveal>)}</div>
+<div className="grid gap-4 md:grid-cols-2">{list.map((b,i)=><Reveal key={b.slug} dir="up" delay={Math.min(i*80,400)} className="flex min-w-0"><Link to={`/berita/${b.slug}`} className={`${card} w-full bg-white/85 text-[#0b2a20] hover:bg-white`}><small className="font-semibold uppercase tracking-wider">{b.kategori} · {tgl(b.tanggal)}</small><h3 className="mt-2 font-display text-2xl uppercase leading-none break-words sm:text-3xl">{b.judul}</h3><p className="mt-3 break-words">{b.ringkas}</p></Link></Reveal>)}</div>
 {!list.length&&<p>Belum ada tulisan di kategori ini.</p>}
 </div></Panel>}
 export function BeritaDetail(){
