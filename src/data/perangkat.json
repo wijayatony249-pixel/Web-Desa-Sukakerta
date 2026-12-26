@@ -1,2 +1,110 @@
-{"perangkat":[{"j":"Kepala Desa","n":""},{"j":"Sekretaris Desa","n":""},{"j":"Kasi Pemerintahan","n":""},{"j":"Kasi Kesejahteraan","n":""},{"j":"Kasi Pelayanan","n":""},{"j":"Kaur Tata Usaha dan Umum","n":""},{"j":"Kaur Keuangan","n":""},{"j":"Kaur Perencanaan","n":""},{"j":"Kepala Dusun","n":""}],
-"lembaga":[["BPD","Badan Permusyawaratan Desa"],["PKK","Pemberdayaan Kesejahteraan Keluarga"],["Karang Taruna","Organisasi kepemudaan desa"]]}
+{
+  "perangkat": [
+    { "j": "Kepala Desa", "n": "Evip Sukmana" },
+    { "j": "Sekretaris Desa", "n": "Andri Suryana" },
+    { "j": "Kasi Pemerintahan", "n": "Nana Juhana" },
+    { "j": "Kasi Kesejahteraan", "n": "Popi Juniasari" },
+    { "j": "Kasi Pelayanan", "n": "E Mayasari H" },
+    { "j": "Kaur Tata Usaha dan Umum", "n": "Solehudin" },
+    { "j": "Kaur Keuangan", "n": "Tika Cahyati" },
+    { "j": "Kaur Perencanaan", "n": "Alief Awaludin" },
+    { "j": "Staf Kasi Kesejahteraan", "n": "Kusmayadi" }
+  ],
+  "lembaga": [
+    {
+      "nama": "BPD",
+      "kepanjangan": "Badan Permusyawaratan Desa · Ketua: Suratman (7 anggota)",
+      "anggota": [
+        { "n": "Suratman", "j": "Ketua BPD" },
+        { "n": "Holikin", "j": "Wakil Ketua BPD" },
+        { "n": "Dadang Komara", "j": "Anggota BPD" },
+        { "n": "Budi Sutopo", "j": "Anggota BPD" },
+        { "n": "Iqro", "j": "Anggota BPD" },
+        { "n": "Nita Dewi Purwanti", "j": "Anggota BPD" },
+        { "n": "Winda Widiyanti", "j": "Anggota BPD" }
+      ]
+    },
+    {
+      "nama": "LPM",
+      "kepanjangan": "Lembaga Pemberdayaan Masyarakat · Ketua: Endang Rustandi",
+      "anggota": [
+        { "n": "Endang Rustandi", "j": "Ketua LPM" }
+      ]
+    },
+    {
+      "nama": "PKK",
+      "kepanjangan": "Pemberdayaan Kesejahteraan Keluarga · Ketua: Susi Susilawati (22 anggota)",
+      "anggota": [
+        { "n": "Susi Susilawati", "j": "Ketua" },
+        { "n": "Ratna Ningsih", "j": "Wakil Ketua" },
+        { "n": "N Ani Mulyani", "j": "Sekretaris" },
+        { "n": "Nani Suryani", "j": "Wakil Sekretaris" },
+        { "n": "Yati", "j": "Bendahara" },
+        { "n": "Nenden", "j": "Wakil Bendahara" },
+        { "n": "Nani", "j": "Ketua Pokja I" },
+        { "n": "Dede", "j": "Wakil Ketua Pokja I" },
+        { "n": "Ropikoh", "j": "Sekretaris" },
+        { "n": "Ii Zulhijah", "j": "Anggota" },
+        { "n": "Ika Sartika", "j": "Ketua Pokja II" },
+        { "n": "Idah", "j": "Wakil Ketua Pokja II" },
+        { "n": "Dede Suryati", "j": "Sekretaris" },
+        { "n": "Yani", "j": "Anggota" },
+        { "n": "Komala", "j": "Ketua Pokja II" },
+        { "n": "Nia Marlina", "j": "Wakil Ketua Pokja III" },
+        { "n": "Cucu", "j": "Sekretaris" },
+        { "n": "Dewi", "j": "Anggota" },
+        { "n": "Sukanah", "j": "Ketua Pokja IV" },
+        { "n": "Itar", "j": "Wakil Ketua Pokja IV" },
+        { "n": "Ayen", "j": "Sekretaris" },
+        { "n": "Ai Haryani", "j": "Anggota" }
+      ]
+    },
+    {
+      "nama": "Karang Taruna",
+      "kepanjangan": "Organisasi kepemudaan desa · Ketua: Ahmad Riswan",
+      "anggota": [
+        { "n": "Ahmad Riswan", "j": "Ketua" }
+      ]
+    },
+    {
+      "nama": "Rukun Warga (RW)",
+      "kepanjangan": "6 Ketua RW wilayah Desa Sukakerta (RW 01–06)",
+      "anggota": [
+        { "n": "Elon Dahlan", "j": "RW 01" },
+        { "n": "Endang", "j": "RW 02" },
+        { "n": "Misna", "j": "RW 03" },
+        { "n": "Dedi A", "j": "RW 04" },
+        { "n": "Yana Mulyana", "j": "RW 05" },
+        { "n": "Adang Jamaludin", "j": "RW 06" }
+      ]
+    },
+    {
+      "nama": "Rukun Tetangga (RT)",
+      "kepanjangan": "22 Ketua RT tersebar di RW 01–06",
+      "anggota": [
+        { "n": "Feri Muharam", "j": "RT 01 · RW 01" },
+        { "n": "Dani Sopiyan", "j": "RT 02 · RW 01" },
+        { "n": "Yana Sutiana", "j": "RT 03 · RW 01" },
+        { "n": "Endang Sukandar", "j": "RT 01 · RW 02" },
+        { "n": "Atim Kustiman", "j": "RT 02 · RW 02" },
+        { "n": "I Made Subrata", "j": "RT 03 · RW 02" },
+        { "n": "Dikdik", "j": "RT 04 · RW 02" },
+        { "n": "Asep Ajat", "j": "RT 01 · RW 03" },
+        { "n": "Jejen", "j": "RT 02 · RW 03" },
+        { "n": "Ahdi", "j": "RT 03 · RW 03" },
+        { "n": "Usup Suparman", "j": "RT 04 · RW 03" },
+        { "n": "Jujun Junaedi", "j": "RT 01 · RW 04" },
+        { "n": "Deni Setiawan", "j": "RT 02 · RW 04" },
+        { "n": "Suherman", "j": "RT 03 · RW 04" },
+        { "n": "Uhen Suhendi", "j": "RT 04 · RW 04" },
+        { "n": "Toto Purwanto", "j": "RT 01 · RW 05" },
+        { "n": "Nunu Nuryana", "j": "RT 02 · RW 05" },
+        { "n": "Kushenda", "j": "RT 03 · RW 05" },
+        { "n": "Opik Mustopa", "j": "RT 01 · RW 06" },
+        { "n": "Yayat Supriatna", "j": "RT 02 · RW 06" },
+        { "n": "Kusnadi", "j": "RT 03 · RW 06" },
+        { "n": "Uu Najmulah", "j": "RT 04 · RW 06" }
+      ]
+    }
+  ]
+}
